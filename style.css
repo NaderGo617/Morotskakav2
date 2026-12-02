@@ -28,6 +28,52 @@ nav {
 
 nav a {
     color: black;
+    font-weight: 1000;
+}
+
+article {
+    border: solid white;
+    background-color: white;
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+.img1 {
+    display: flex;
+    width: 350px;
+    margin-left: 1000px;
+    margin-top: -780px;
+    border-radius: 10px;
+    
+}
+
+.img2 {
+    display: flex;
+    width: 350px;
+    margin-left: 1450px;
+    margin-top: -400px;
+    border-radius: 10px;
+}
+
+section {
+    display: flex;
+    margin-left: 1000px;
+    margin-top: 100px;
+    font-size: 30px;
+    border: solid white;
+    background-color: white;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: #E06D2B;
+    color: #2C1E16;
+    border-radius: 20px;
+    padding: 5px;
+    font-size: 25px;
+    margin-top: -10px;
+    font-weight: 1000;
 }
 
 

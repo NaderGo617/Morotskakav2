@@ -1,0 +1,35 @@
+body { 
+    background-color: #FAF6F0;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    border: solid #E06D2B;
+    background-color:  #E06D2B;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 50px;
+    color: #2C1E16;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    width: 90vw;
+    margin-left: 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    border: solid white;
+    background-color: white;
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+nav a {
+    color: black;
+}
+
+
+
+
